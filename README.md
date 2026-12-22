@@ -4,7 +4,7 @@ Hi, I'm Josh. I'm a web and software developer in South Africa, going into my fi
 
 I grew up building things, first with Lego and then in Minecraft, and nearly became an architect. Now I build for the web, and I still care most about structure.
 
-**Open to junior and freelance web or software work in 2027.**
+**Open to junior and freelance web or software work in 2027.** Email me at [joshua.huisman06@gmail.com](mailto:joshua.huisman06@gmail.com).
 
 ## Selected work
 

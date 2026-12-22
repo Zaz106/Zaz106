@@ -1,4 +1,4 @@
-<img src="header.png" alt="I design websites, then build them. Joshua Huisman" width="100%">
+<img src="header.jpg" alt="I design websites, then build them. Joshua Huisman" width="100%">
 
 Hi, I'm Josh. I'm a web and software developer in South Africa, going into my final year of Application Development.
 
